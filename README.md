@@ -18,32 +18,32 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 - **TMLR 2026**  
   *[CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Inspired Planning](https://openreview.net/pdf?id=Zk87VXBW8A)*
 
-  **Authors**: Minh Hoang Nguyen, Van Dai Do, Dung Nguyen, Thin Nguyen, Hung Le
+  **Authors**: **Minh Hoang Nguyen**, Van Dai Do, Dung Nguyen, Thin Nguyen, Hung Le
 
 - **NeurIPS 2026**  
   *[SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting](https://openreview.net/pdf?id=DRNgEw9MBD)*  
 
-  **Authors**: Van Dai Do, Huu Hiep Nguyen, Minh Hoang Nguyen, Hung Le
+  **Authors**: Van Dai Do, Huu Hiep Nguyen, **Minh Hoang Nguyen**, Hung Le
 
 - **ICML 2026**  
   *[Reviving Error Correction in Modern Deep Time-Series Forecasting](https://openreview.net/pdf?id=vff4htYMrO)*  
 
-  **Authors**: Minh Hoang Nguyen, Huu Hiep Nguyen, Dung Nguyen, Kien Do, Hung Le
+  **Authors**: **Minh Hoang Nguyen**, Huu Hiep Nguyen, Dung Nguyen, Kien Do, Hung Le
   
 - **AISTATS 2026**  
   *[Spectral Text Fusion: A Frequency-Aware Approach to Multimodal Time-Series Forecasting](https://arxiv.org/pdf/2602.01588)*  
 
-  **Authors**: Huu Hiep Nguyen, Minh Hoang Nguyen, Dung Nguyen, Hung Le
+  **Authors**: Huu Hiep Nguyen, **Minh Hoang Nguyen**, Dung Nguyen, Hung Le
 
 - **ICDM 2025**  
   *[Accelerating Long-Term Molecular Dynamics with Physics-Informed Time-Series Forecasting](https://arxiv.org/pdf/2510.01206?)*  
 
-  **Authors**: Hung Le, Sherif Abbas, Minh Hoang Nguyen, Van Dai Do, Huu Hiep Nguyen, Dung Nguyen
+  **Authors**: Hung Le, Sherif Abbas, **Minh Hoang Nguyen**, Van Dai Do, Huu Hiep Nguyen, Dung Nguyen
   
 - **ECAI 2025**  
   *[Cross-Domain Offline Reinforcement Learning with Nearest-Neighbor Guided Diffusion Model](https://arxiv.org/pdf/2507.20499?)*  
 
-  **Authors**: Linh Le Pham Van, Minh Hoang Nguyen, Duc Kieu, Hung Le, Hung The Tran, Sunil Gupta
+  **Authors**: Linh Le Pham Van, **Minh Hoang Nguyen**, Duc Kieu, Hung Le, Hung The Tran, Sunil Gupta
 
 - **ECML/PKDD 2025**  
   *[Hybrid Cross-domain Robust Reinforcement Learning](https://arxiv.org/pdf/2505.23003?)*  
