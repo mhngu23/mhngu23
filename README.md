@@ -15,6 +15,16 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 ---
 
 ### 🚀 PhD Research Journey
+- **TMLR 2026**  
+  *[CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Inspired Planning](https://openreview.net/pdf?id=Zk87VXBW8A)*
+
+  **Authors**: Minh Hoang Nguyen, Van Dai Do, Dung Nguyen, Thin Nguyen, Hung Le
+
+- **NeurIPS 2026**  
+  *[SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting](https://openreview.net/pdf?id=DRNgEw9MBD)*  
+
+  **Authors**: Van Dai Do, Huu Hiep Nguyen, Minh Hoang Nguyen, Hung Le
+
 - **ICML 2026**  
   *[Reviving Error Correction in Modern Deep Time-Series Forecasting](https://openreview.net/pdf?id=vff4htYMrO)*  
 
