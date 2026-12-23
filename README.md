@@ -14,7 +14,7 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 
 ---
 
-### 🚀 PhD Research Journey
+### 🚀 Research Journey
 - **AAMAS 2027**  
   *CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents*
 
@@ -80,10 +80,6 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
   *[Git Repo](https://github.com/rl-memory-exploration-tutorial/rl-memory-exploration-tutorial.github.io)*
 
   **Authors**: Hung Le, **Minh Hoang Nguyen**, Van Dai Do
-
----
-
-### 📄 Other Publications
 
 - **ACSW 2023**  
   *[Rug-pull Malicious Token Detection on Blockchain Using Supervised Learning with Feature Engineering](https://doi.org/10.1145/3579375.3579385)*
