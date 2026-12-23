@@ -15,6 +15,15 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 ---
 
 ### 🚀 PhD Research Journey
+- **AAMAS 2027**  
+  *CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents*
+
+    **Authors**: **Minh Hoang Nguyen**, Linh Le, Thin Nguyen, Hung Le
+
+  *Steering Frozen Vision-Language Models with Retrieved Action Labels*
+
+   **Authors**: Van Dai Do, **Minh Hoang Nguyen**, Thin Nguyen, Hung Le
+
 - **TMLR 2026**  
   *[CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Inspired Planning](https://openreview.net/pdf?id=Zk87VXBW8A)*
 
