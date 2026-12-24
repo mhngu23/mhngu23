@@ -10,7 +10,7 @@ I'm Henry, an AI Engineer at **Atlassian** in Melbourne. I build and study decis
 ## Background
 
 - **AI Engineer**, Atlassian
-- **PhD research**, [A2I2 Lab](https://www.deakin.edu.au/a2i2), Deakin University
+- **PhD in Computer Science**, [A2I2 Lab](https://www.deakin.edu.au/a2i2), Deakin University
 - **Master of Artificial Intelligence**, RMIT University, GPA 3.9/4.0
 
 I'm open to research collaboration on agents, reinforcement learning, and time-series forecasting. LinkedIn is the best way to reach me.
@@ -20,9 +20,8 @@ I'm open to research collaboration on agents, reinforcement learning, and time-s
 | Project | What it does |
 | :-- | :-- |
 | [research-partner-agent](https://github.com/mhngu23/research-partner-agent) | Self-hosted AI research partner that reviews your own paper drafts. Runs on Discord, Slack, Teams, and the command line. |
-| [VACERL](https://github.com/mhngu23/Variable-Agnostic-Causal-Exploration-for-Reinforcement-Learning-VACERL) | Code for *Variable-Agnostic Causal Exploration for Reinforcement Learning* (ECML/PKDD 2024). |
-| [CRDT](https://github.com/mhngu23/Beyond-the-Known-Decision-Making-with-Counterfactual1-Reasoning-Decision-Transformer) | Code for the *Counterfactual Reasoning Decision Transformer* (IJCAI 2025). |
-| [CausalPlan](https://github.com/mhngu23/CausalPlan-Empowering-Efficient-LLM-Multi-Agent-Coordination-Through-Causality-Inspired-Planning) | Code for *CausalPlan*, causality-inspired planning for LLM multi-agent coordination (TMLR 2026). |
+| [Hand-pose-detection-benchmark](https://github.com/khoraVIE/Hand-pose-detection-benchmark) | Benchmark of 3D hand pose and camera tracking from first-person video. Compares MINT, HaWoR, Dyn-HaMR, and ACE-Ego-Hand on 400 EgoDex and EgoVerse Aria clips, all scored the same way. |
+| [Time-series-memory](https://github.com/DA2I2-SLM/Time-series-memory) | Curated paper collection on memory in deep time-series models, the companion to our survey. |
 
 ## Publications
 
