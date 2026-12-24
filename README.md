@@ -1,119 +1,57 @@
-👋 Hi, I'm **Henry ([@mhngu23](https://mhngu23.github.io/mhnguyen-ai.github.io/))** — a passionate researcher in **Artificial Intelligence** and **Machine Learning**, with a particular focus on **Reinforcement Learning**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Minh Hoang Nguyen, AI Engineer at Atlassian" width="100%">
+</picture>
 
-My research focuses on advancing the frontiers of artificial intelligence, specifically on **decision-making agents**, to solve real-world problems and improve quality of life. I am driven by a commitment to impactful innovation, aiming to build intelligent systems that contribute to smarter, more sustainable communities. With a strong foundation in both theoretical and applied AI, I seek to bridge research and practice to create meaningful technological solutions that empower society.
+I'm Henry, an AI Engineer at **Atlassian** in Melbourne. I build and study decision-making agents, with research spanning reinforcement learning, causal reasoning, and LLM agents that plan and coordinate.
 
-🎓 I'm currently a **PhD student** at the **[A2i2 Lab](https://www.deakin.edu.au/a2i2)**, **Deakin University**, Australia.  
-🎓 I hold a **Master of Artificial Intelligence** from **RMIT University**, where I graduated with a **GPA of 3.9/4.0**.
+[Website](https://mhngu23.github.io/mhnguyen-ai.github.io/) &nbsp;|&nbsp; [Google Scholar](https://scholar.google.com/citations?user=bU_mv-8AAAAJ&hl=en) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/minh-hoang-nguyen-521500175/) &nbsp;|&nbsp; [ORCID](https://orcid.org/0000-0002-8134-3341)
 
+## Background
 
-📌 **Google Scholar**: [https://scholar.google.com/citations?user=bU_mv-8AAAAJ&hl=en](https://scholar.google.com/citations?user=bU_mv-8AAAAJ&hl=en)  
-🔗 **LinkedIn**: [https://www.linkedin.com/in/minh-hoang-nguyen-521500175/](https://www.linkedin.com/in/minh-hoang-nguyen-521500175/)  
-🧬 **ORCID**: [https://orcid.org/0000-0002-8134-3341](https://orcid.org/0000-0002-8134-3341)
+- **AI Engineer**, Atlassian
+- **PhD research**, [A2I2 Lab](https://www.deakin.edu.au/a2i2), Deakin University
+- **Master of Artificial Intelligence**, RMIT University, GPA 3.9/4.0
 
-🤝 I’m always open to **collaboration** and **new opportunities** in AI/ML research and applied projects. Let’s connect!
+I'm open to research collaboration on agents, reinforcement learning, and time-series forecasting. LinkedIn is the best way to reach me.
 
----
+## Open source
 
-### 🚀 Research Journey
-- **AAMAS 2027**  
-  *CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents*
+| Project | What it does |
+| :-- | :-- |
+| [research-partner-agent](https://github.com/mhngu23/research-partner-agent) | Self-hosted AI research partner that reviews your own paper drafts. Runs on Discord, Slack, Teams, and the command line. |
+| [VACERL](https://github.com/mhngu23/Variable-Agnostic-Causal-Exploration-for-Reinforcement-Learning-VACERL) | Code for *Variable-Agnostic Causal Exploration for Reinforcement Learning* (ECML/PKDD 2024). |
+| [CRDT](https://github.com/mhngu23/Beyond-the-Known-Decision-Making-with-Counterfactual1-Reasoning-Decision-Transformer) | Code for the *Counterfactual Reasoning Decision Transformer* (IJCAI 2025). |
+| [CausalPlan](https://github.com/mhngu23/CausalPlan-Empowering-Efficient-LLM-Multi-Agent-Coordination-Through-Causality-Inspired-Planning) | Code for *CausalPlan*, causality-inspired planning for LLM multi-agent coordination (TMLR 2026). |
 
-    **Authors**: **Minh Hoang Nguyen**, Linh Le, Thin Nguyen, Hung Le
+## Publications
 
-  *Steering Frozen Vision-Language Models with Retrieved Action Labels*
+| Venue | Paper |
+| :-- | :-- |
+| AAMAS&nbsp;2027 | **CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents**<br><sub>**Minh Hoang Nguyen**, Linh Le, Thin Nguyen, Hung Le</sub> |
+| AAMAS&nbsp;2027 | **Steering Frozen Vision-Language Models with Retrieved Action Labels**<br><sub>Van Dai Do, **Minh Hoang Nguyen**, Thin Nguyen, Hung Le</sub> |
+| NeurIPS&nbsp;2026 | [**SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting**](https://openreview.net/pdf?id=DRNgEw9MBD)<br><sub>Van Dai Do, Huu Hiep Nguyen, **Minh Hoang Nguyen**, Hung Le</sub> |
+| ICML&nbsp;2026 | [**Reviving Error Correction in Modern Deep Time-Series Forecasting**](https://openreview.net/pdf?id=vff4htYMrO)<br><sub>**Minh Hoang Nguyen**, Huu Hiep Nguyen, Dung Nguyen, Kien Do, Hung Le</sub> |
+| TMLR&nbsp;2026 | [**CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Inspired Planning**](https://openreview.net/pdf?id=Zk87VXBW8A)<br><sub>**Minh Hoang Nguyen**, Van Dai Do, Dung Nguyen, Thin Nguyen, Hung Le &nbsp;/&nbsp; [code](https://github.com/mhngu23/CausalPlan-Empowering-Efficient-LLM-Multi-Agent-Coordination-Through-Causality-Inspired-Planning)</sub> |
+| AISTATS&nbsp;2026 | [**Spectral Text Fusion: A Frequency-Aware Approach to Multimodal Time-Series Forecasting**](https://arxiv.org/pdf/2602.01588)<br><sub>Huu Hiep Nguyen, **Minh Hoang Nguyen**, Dung Nguyen, Hung Le</sub> |
+| ICDM&nbsp;2025 | [**Accelerating Long-Term Molecular Dynamics with Physics-Informed Time-Series Forecasting**](https://arxiv.org/pdf/2510.01206)<br><sub>Hung Le, Sherif Abbas, **Minh Hoang Nguyen**, Van Dai Do, Huu Hiep Nguyen, Dung Nguyen</sub> |
+| ECAI&nbsp;2025 | [**Cross-Domain Offline Reinforcement Learning with Nearest-Neighbor Guided Diffusion Model**](https://arxiv.org/pdf/2507.20499)<br><sub>Linh Le Pham Van, **Minh Hoang Nguyen**, Duc Kieu, Hung Le, Hung The Tran, Sunil Gupta</sub> |
+| ECML/PKDD&nbsp;2025 | [**Hybrid Cross-domain Robust Reinforcement Learning**](https://arxiv.org/pdf/2505.23003)<br><sub>Linh Le Pham Van, **Minh Hoang Nguyen**, Hung Le, Hung Tran The, Sunil Gupta</sub> |
+| IJCAI&nbsp;2025 | [**Beyond the Known: Decision Making with Counterfactual Reasoning Decision Transformer**](https://arxiv.org/pdf/2505.09114)<br><sub>**Minh Hoang Nguyen**, Linh Le Pham Van, Thommen George Karimpanal, Sunil Gupta, Hung Le &nbsp;/&nbsp; [code](https://github.com/mhngu23/Beyond-the-Known-Decision-Making-with-Counterfactual1-Reasoning-Decision-Transformer)</sub> |
+| ECML/PKDD&nbsp;2024 | [**Variable-Agnostic Causal Exploration for Reinforcement Learning**](https://doi.org/10.1007/978-3-031-70344-7_13)<br><sub>**Minh Hoang Nguyen**, Hung Le, Svetha Venkatesh &nbsp;/&nbsp; [code](https://github.com/mhngu23/Variable-Agnostic-Causal-Exploration-for-Reinforcement-Learning-VACERL)</sub> |
+| AAMAS&nbsp;2024 Tutorial | **Reinforcement Learning Exploration via Memory**<br><sub>Hung Le, **Minh Hoang Nguyen**, Van Dai Do &nbsp;/&nbsp; [materials](https://github.com/rl-memory-exploration-tutorial/rl-memory-exploration-tutorial.github.io)</sub> |
+| ACSW&nbsp;2023 | [**Rug-pull Malicious Token Detection on Blockchain Using Supervised Learning with Feature Engineering**](https://doi.org/10.1145/3579375.3579385)<br><sub>**Minh Hoang Nguyen**, Phuong Duy Huynh, Son Hoang Dau, Xiaodong Li</sub> |
 
-   **Authors**: Van Dai Do, **Minh Hoang Nguyen**, Thin Nguyen, Hung Le
+## Reading lists
 
-- **TMLR 2026**  
-  *[CausalPlan: Empowering Efficient LLM Multi-Agent Coordination Through Causality-Inspired Planning](https://openreview.net/pdf?id=Zk87VXBW8A)*
+- [vla_paper_tracker](https://github.com/mhngu23/vla_paper_tracker) tracks vision-language-action models used as controllers for robots and RL policies.
+- [llm-reasoning-papers](https://github.com/mhngu23/llm-reasoning-papers) tracks research on the reasoning abilities of large language models.
+- [llm-as-classical-rl-implementer](https://github.com/mhngu23/llm-as-classical-rl-implementer) tracks papers that use LLMs to implement classical RL algorithms.
 
-  **Authors**: **Minh Hoang Nguyen**, Van Dai Do, Dung Nguyen, Thin Nguyen, Hung Le
+## Study notes
 
-- **NeurIPS 2026**  
-  *[SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting](https://openreview.net/pdf?id=DRNgEw9MBD)*  
+Implementations I wrote to learn the fundamentals by hand.
 
-  **Authors**: Van Dai Do, Huu Hiep Nguyen, **Minh Hoang Nguyen**, Hung Le
-
-- **ICML 2026**  
-  *[Reviving Error Correction in Modern Deep Time-Series Forecasting](https://openreview.net/pdf?id=vff4htYMrO)*  
-
-  **Authors**: **Minh Hoang Nguyen**, Huu Hiep Nguyen, Dung Nguyen, Kien Do, Hung Le
-  
-- **AISTATS 2026**  
-  *[Spectral Text Fusion: A Frequency-Aware Approach to Multimodal Time-Series Forecasting](https://arxiv.org/pdf/2602.01588)*  
-
-  **Authors**: Huu Hiep Nguyen, **Minh Hoang Nguyen**, Dung Nguyen, Hung Le
-
-- **ICDM 2025**  
-  *[Accelerating Long-Term Molecular Dynamics with Physics-Informed Time-Series Forecasting](https://arxiv.org/pdf/2510.01206?)*  
-
-  **Authors**: Hung Le, Sherif Abbas, **Minh Hoang Nguyen**, Van Dai Do, Huu Hiep Nguyen, Dung Nguyen
-  
-- **ECAI 2025**  
-  *[Cross-Domain Offline Reinforcement Learning with Nearest-Neighbor Guided Diffusion Model](https://arxiv.org/pdf/2507.20499?)*  
-
-  **Authors**: Linh Le Pham Van, **Minh Hoang Nguyen**, Duc Kieu, Hung Le, Hung The Tran, Sunil Gupta
-
-- **ECML/PKDD 2025**  
-  *[Hybrid Cross-domain Robust Reinforcement Learning](https://arxiv.org/pdf/2505.23003?)*  
-
-  **Authors**: Linh Le Pham Van, **Minh Hoang Nguyen**, Hung Le, Hung Tran The, Sunil Gupta
-
-- **IJCAI 2025**  
-  *[Beyond the Known: Decision Making with Counterfactual Reasoning Decision Transformer](https://arxiv.org/pdf/2505.09114)*
-  
-  *[Git Repo](https://github.com/mhngu23/Beyond-the-Known-Decision-Making-with-Counterfactual1-Reasoning-Decision-Transformer)*
-
-  **Authors**: **Minh Hoang Nguyen**, Linh Le Pham Van, Thommen George Karimpanal, Sunil Gupta, Hung Le  
-
-
-- **ECML/PKDD 2024**  
-  *[Variable-Agnostic Causal Exploration for Reinforcement Learning](https://doi.org/10.1007/978-3-031-70344-7_13)*
-
-  *[Git Repo](https://github.com/mhngu23/Variable-Agnostic-Causal-Exploration-for-Reinforcement-Learning-VACERL)*
-
-  **Authors**: **Minh Hoang Nguyen**, Hung Le, Svetha Venkatesh
-
-- **AAMAS 2024 Tutorial**  
-  *Reinforcement Learning Exploration via Memory*  
-
-  *[Git Repo](https://github.com/rl-memory-exploration-tutorial/rl-memory-exploration-tutorial.github.io)*
-
-  **Authors**: Hung Le, **Minh Hoang Nguyen**, Van Dai Do
-
-- **ACSW 2023**  
-  *[Rug-pull Malicious Token Detection on Blockchain Using Supervised Learning with Feature Engineering](https://doi.org/10.1145/3579375.3579385)*
-  
-  **Author**: **Minh Hoang Nguyen**, Phuong Duy Huynh, Son Hoang Dau, Xiaodong Li
-
----
-### 📖 Current Reading
-- [**vla-as-robotic-cotroller**](https://github.com/mhngu23/vla_paper_tracker)  
-  > 🦾 Focus: Investigating how large language models can serve as controllers for robotic systems and reinforcement learning policies.
-- [**llm-reasoning-papers**](https://github.com/mhngu23/llm-reasoning-papers)  
-  > 🤖 Focus: Tracking and understanding current research on reasoning abilities in large language models (LLMs).
-- [**llm-as-classical-rl-implementer**](https://github.com/mhngu23/llm-as-classical-rl-implementer)  
-  > 📘 Focus: Exploring how LLMs are used to implement classical reinforcement learning (RL) algorithms.
----
-
-
-### 🧠 Study Suite
-
-A curated set of personal repositories focused on mastering core AI/ML disciplines through hands-on implementation and experimentation.
-- [**ai-architectures-from-scratch**](https://github.com/mhngu23/ai-architectures-from-scratch)  
-  > 🔍 Focus: Fundamental understanding of deep nets and their mechanics.
-
-- [**rl-study-suite**](https://github.com/mhngu23/rl-study-suite)  
-  > 🎓 Focus: Policy gradients, value-based methods, actor-critic methods.
-
-- [**timeseries-study-suite**](https://github.com/mhngu23/timeseries-study-suite)  
-  > 📈 Focus: Classical & neural forecasting models, evaluation, visualization.
----
-
-Thanks for stopping by! ⭐️
-
-
-<!---
-mhngu23/mhngu23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- [ai-architectures-from-scratch](https://github.com/mhngu23/ai-architectures-from-scratch) covers Transformers, CNNs, RNNs, autoencoders, and GANs.
+- [rl-study-suite](https://github.com/mhngu23/rl-study-suite) covers policy gradients, value-based methods, and actor-critic methods.
+- [timeseries-study-suite](https://github.com/mhngu23/timeseries-study-suite) covers classical and neural forecasting models, with evaluation and visualization.
