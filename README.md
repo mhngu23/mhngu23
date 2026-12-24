@@ -5,7 +5,7 @@
 
 I'm Henry, an AI Engineer at **Atlassian** in Sydney. I build and study decision-making agents, with research spanning reinforcement learning, causal reasoning, and LLM agents that plan and coordinate.
 
-[Website](https://mhngu23.github.io/mhnguyen-ai.github.io/) &nbsp;|&nbsp; [Google Scholar](https://scholar.google.com/citations?user=bU_mv-8AAAAJ&hl=en) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/minh-hoang-nguyen-521500175/) &nbsp;|&nbsp; [ORCID](https://orcid.org/0000-0002-8134-3341)
+[Website](https://mhngu23.github.io/mhnguyen-ai.github.io/) &nbsp;|&nbsp; [Google Scholar](https://scholar.google.com/citations?user=bU_mv-8AAAAJ&hl=en) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/hoang-nguyen-521500175/) &nbsp;|&nbsp; [ORCID](https://orcid.org/0000-0002-8134-3341)
 
 ## Background
 
