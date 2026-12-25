@@ -41,11 +41,6 @@ I'm open to research collaboration on agents, reinforcement learning, and time-s
 | AAMAS&nbsp;2024 Tutorial | **Reinforcement Learning Exploration via Memory**<br><sub>Hung Le, **Minh Hoang Nguyen**, Van Dai Do &nbsp;/&nbsp; [materials](https://github.com/rl-memory-exploration-tutorial/rl-memory-exploration-tutorial.github.io)</sub> |
 | ACSW&nbsp;2023 | [**Rug-pull Malicious Token Detection on Blockchain Using Supervised Learning with Feature Engineering**](https://doi.org/10.1145/3579375.3579385)<br><sub>**Minh Hoang Nguyen**, Phuong Duy Huynh, Son Hoang Dau, Xiaodong Li</sub> |
 
-## Reading lists
-
-- [vla_paper_tracker](https://github.com/mhngu23/vla_paper_tracker) tracks vision-language-action models used as controllers for robots and RL policies.
-- [llm-reasoning-papers](https://github.com/mhngu23/llm-reasoning-papers) tracks research on the reasoning abilities of large language models.
-- [llm-as-classical-rl-implementer](https://github.com/mhngu23/llm-as-classical-rl-implementer) tracks papers that use LLMs to implement classical RL algorithms.
 
 ## Study notes
 
